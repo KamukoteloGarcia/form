@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    outline: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+div.menu  {
+    width: 20%;
+    height: 100%;
+    
+    & .header{
+        background: blue;
+        width: 100%;
+        height: 8%;
+    }
+
+    & .menu-user{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        height: 25%;
+        border-bottom: 1px solid rgb(211, 209, 209);
+        
+        & img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+
+        .user-txt{
+            & h2{
+                font-size: 13px;
+            }
+        
+            & p{
+                font-size: 10px;
+            }
+        }
+    }
+
+    & .opcoes{
+        display: flex;
+        flex-direction: column;
+        padding-top: 7px;
+        padding-left: 15px;
+        height: 75%;
+
+        & h3{
+            font-size: 10px;
+            color: gray;
+        }
+        & ul li{
+            margin-top: 10px;
+            padding-inline: 10px;
+            /* padding-block: 14px; */
+            height: 23%;
+
+            & a{
+                
+                button{
+                    color: rgb(48, 47, 47);
+                    width: 100%;
+                    height: 100%;
+                    text-align: left;
+                    border: none;
+                    background-color: white;
+                    cursor: pointer;
+                }
+
+                .bg-active{
+                    background-color: rgb(240, 239, 239);
+                }
+            }
+        }
+    }
+}
+
+div.main{
+    width: 80%;
+    background: rgb(236, 236, 236);
+    height: 100vh;
+    
+    & header{
+        background-color: rgb(13, 111, 223);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-inline: 15px;
+        color: white;
+        height: 8%;
+
+        & h2{
+            font-size: 12px;
+            color: rgb(184, 184, 184);
+        }
+
+        & nav ul{
+            display: flex;
+            gap: 10px;
+        }
+    }
+
+    & main{
+        padding: 30px;
+        overflow: auto;
+
+        & .line1{
+            display: flex;
+            font-size: 12px;
+            gap: 20px;
+
+
+            & .welcome{
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                background-color: white;
+                color: rgb(67, 67, 67);
+                padding: 20px;
+                
+                & h2{
+                    font-weight: normal;
+                    margin-bottom: 5px;
+
+                    & span{
+                        color: blue;
+                    }
+                }
+                
+            }
+            
+            & .active{
+                flex: 1;
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+                background-color: white;
+                color: rgb(67, 67, 67);
+                padding: 20px;
+
+                & h2{
+                    margin-bottom: 5px;
+                    font-weight: normal;
+                }
+            }
+        }
+
+        & .line2{
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 12px;
+            gap: 20px;
+
+            & .card{
+                flex: 1;
+                background-color: white;
+                position: relative;
+                
+                .card-txt{
+                    padding: 20px;
+                    margin-bottom: 30px;
+
+                    & h3{
+                        margin-bottom: 5px;
+                        font-weight: normal;
+                    }
+                
+                }
+
+                & .azul{
+                    position: absolute;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: blue;
+                    color: white;
+                    border: none;
+                    padding: 5px;
+                }
+
+                & .vermelho{
+                    position: absolute;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: red;
+                    color: white;
+                    border: none;
+                    padding: 5px;
+                }
+
+                & .verde{
+                    position: absolute;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: green;
+                    color: white;
+                    border: none;
+                    padding: 5px;
+                }
+
+                & .laranja{
+                    position: absolute;
+                    bottom: 0;
+                    width: 100%;
+                    background-color: orange;
+                    color: white;
+                    border: none;
+                    padding: 5px;
+                }
+
+
+
+            }
+        }
+    }
+}
